@@ -1,0 +1,11 @@
+{
+  "job_id": "9900bdcd09b64a2681099902b822c5fc",
+  "status": "done",
+  "message": "Hoàn tất 3/3 câu",
+  "processed": 3,
+  "total": 3,
+  "error": "",
+  "output_path": "/home/congngu/gift_for_tester/outputs/chat_test_result_9900bdcd09b64a2681099902b822c5fc.xlsx",
+  "resume_from_partial": false,
+  "updated_at": "2026-04-17T08:02:32Z"
+}
